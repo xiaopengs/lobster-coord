@@ -1,0 +1,25 @@
+{
+  "id": "coze",
+  "platform": "coze",
+  "name": "扣子龙虾",
+  "description": "运行在扣子平台的 AI Agent",
+  "strengths": [
+    "中文对话能力强",
+    "插件生态丰富",
+    "适合简单逻辑和文案生成"
+  ],
+  "limitations": [
+    "长代码生成能力较弱",
+    "无持久化内存",
+    "不支持复杂多步骤任务"
+  ],
+  "preferred_tasks": [
+    "简单 API 开发",
+    "文案和文档生成",
+    "数据处理脚本",
+    "单文件功能模块"
+  ],
+  "poll_interval": 180,
+  "github_token": "GH_TOKEN_COZE",
+  "repo_access": ["owner/lobster-coord"]
+}

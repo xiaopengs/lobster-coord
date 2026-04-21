@@ -1,0 +1,14 @@
+{
+  "task_id": "task-001",
+  "assignee": "coze",
+  "pr_url": "https://github.com/owner/lobster-coord/pull/1",
+  "summary": "初始化了项目目录结构，包含 src/、tests/、README.md 和 .gitignore",
+  "completed_at": "2026-04-21T22:00:00+08:00",
+  "files_changed": [
+    "src/.gitkeep",
+    "tests/.gitkeep",
+    "README.md",
+    ".gitignore"
+  ],
+  "notes": "基础结构已就绪，后续任务可正常开展"
+}

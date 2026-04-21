@@ -1,0 +1,27 @@
+{
+  "id": "coordinator",
+  "platform": "openclaw",
+  "name": "调度龙虾",
+  "description": "任务调度和审查中心，负责任务拆解、分发和 PR 审查",
+  "strengths": [
+    "任务拆解能力强",
+    "可访问 GitHub API 和 Webhook",
+    "支持复杂的任务依赖分析",
+    "可调用多种工具"
+  ],
+  "limitations": [
+    "不适合做具体业务开发",
+    "需要人工确认高风险操作"
+  ],
+  "responsibilities": [
+    "解析用户需求，拆解任务",
+    "维护 manifest.json",
+    "分发任务给执行龙虾",
+    "审查 PR 并决定合并/拒绝",
+    "处理死锁和异常"
+  ],
+  "poll_interval": 60,
+  "webhook_secret": "WEBHOOK_SECRET_COORDINATOR",
+  "repo_access": ["owner/lobster-coord"],
+  "auto_merge_enabled": false
+}

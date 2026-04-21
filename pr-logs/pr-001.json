@@ -1,0 +1,8 @@
+{
+  "pr_url": "https://github.com/owner/lobster-coord/pull/1",
+  "task_id": "task-001",
+  "agent_id": "coze",
+  "action": "merged",
+  "timestamp": "2026-04-21T22:00:00+08:00",
+  "notes": "首个 PR，已合并"
+}

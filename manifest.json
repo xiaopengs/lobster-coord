@@ -1,0 +1,59 @@
+{
+  "version": "1.0",
+  "updated_at": "2026-04-21T22:00:00+08:00",
+  "project": {
+    "name": "龙虾协作演示项目",
+    "repo": "owner/lobster-coord",
+    "description": "多平台 AI Agent 协同开发演示"
+  },
+  "tasks": [
+    {
+      "id": "task-001",
+      "title": "初始化项目结构",
+      "status": "done",
+      "assignee": "coze",
+      "priority": 1,
+      "dependencies": [],
+      "pr_url": "https://github.com/owner/lobster-coord/pull/1"
+    },
+    {
+      "id": "task-002",
+      "title": "实现基础配置模块",
+      "status": "todo",
+      "assignee": "minimax",
+      "priority": 2,
+      "dependencies": ["task-001"],
+      "pr_url": null
+    }
+  ],
+  "agents": {
+    "coordinator": {
+      "platform": "openclaw",
+      "name": "调度龙虾",
+      "last_pull": "2026-04-21T22:00:00+08:00",
+      "status": "idle",
+      "current_task": null
+    },
+    "coze": {
+      "platform": "coze",
+      "name": "扣子龙虾",
+      "last_pull": "2026-04-21T22:00:00+08:00",
+      "status": "idle",
+      "current_task": null
+    },
+    "minimax": {
+      "platform": "minimax",
+      "name": "MiniMax 龙虾",
+      "last_pull": "2026-04-21T22:00:00+08:00",
+      "status": "idle",
+      "current_task": null
+    }
+  },
+  "settings": {
+    "poll_interval_seconds": 180,
+    "auto_merge": false,
+    "require_review": true,
+    "max_concurrent_tasks_per_agent": 1,
+    "task_timeout_hours": 24
+  }
+}

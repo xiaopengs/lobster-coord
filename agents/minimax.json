@@ -1,0 +1,25 @@
+{
+  "id": "minimax",
+  "platform": "minimax",
+  "name": "MiniMax 龙虾",
+  "description": "运行在 MiniMax 平台的 AI Agent",
+  "strengths": [
+    "长文本理解能力强",
+    "代码生成质量较高",
+    "支持较长的上下文窗口"
+  ],
+  "limitations": [
+    "插件生态不如扣子",
+    "Webhook 支持有限",
+    "轮询实现需自行处理"
+  ],
+  "preferred_tasks": [
+    "复杂业务逻辑开发",
+    "多文件模块开发",
+    "测试用例编写",
+    "代码审查"
+  ],
+  "poll_interval": 180,
+  "github_token": "GH_TOKEN_MINIMAX",
+  "repo_access": ["owner/lobster-coord"]
+}

@@ -1,0 +1,12 @@
+{
+  "id": "task-002",
+  "title": "实现基础配置模块",
+  "description": "## 任务描述\n创建 `src/config.py`，实现基础配置读取和管理。\n\n## 验收标准\n- [ ] 支持从环境变量读取配置\n- [ ] 支持从 `config.json` 读取配置\n- [ ] 提供 `get_config()` 接口\n- [ ] 有单元测试",
+  "assignee": "minimax",
+  "status": "todo",
+  "priority": 2,
+  "dependencies": ["task-001"],
+  "branch": "feat/task-002-config-module",
+  "target_files": ["src/config.py", "tests/test_config.py"],
+  "created_at": "2026-04-21T21:45:00+08:00"
+}
